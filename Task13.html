@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+           function calculateWeight() {
+    const weight = prompt("Enter weight:");
+    if (weight !== null && !isNaN(weight)) {
+        const height = weight;
+        alert(`${weight} kgs : ${height.toFixed(2)} m.`);
+    } else {
+        alert("Invalid input. Please enter a number.");
+    }
+}
+// Call the function to run the program
+  calculateWeight();
+  
+    </script>
+</body>
+</html>
