@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+         // Using if-else statement
+        let trafficLight = "red";
+        let greetingIf;
+        if (trafficLight === "red") {
+            action = "Stop";
+        } else if (trafficLight === "yellow") {
+            action = "Get Ready";
+        } else if (trafficLight === "green") {
+            action = "go";
+        } else {
+            action = "Wait";
+        }
+        console.log(action);
+        // Using switch statement
+        let trafficLight1 = "green" ;
+        switch (trafficLight1) {
+            case "red":
+                action = "Stop";
+                break;
+            case "yellow":
+                action = "get ready";
+                break;
+            case "green":
+                action = "go";
+                break;
+            default:
+                action = "Wait";
+        }
+        console.log(action);
+    </script>
+</body>
+</html>
