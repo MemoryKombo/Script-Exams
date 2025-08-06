@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+            margin: 0;
+        }
+    
+    div {
+        background-color: #201f79;
+        font-weight: 200;
+        font-size: 1.3rem;
+        font-family: "Segoe UI", Verdana, sans-serif;
+        color: rgb(73, 72, 72);
+        padding: 0.6rem 0.4rem;
+        margin: 0.5rem 0;
+        box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+    }
+    h1{
+        font-weight: 200;
+        font-size: 1.3rem;
+    }
+</style>
+</head>
+<body>
+    <script>
+        // Array data from the provided image
+const products = [
+    "wirelessHeadphones",
+    "Electric Kettle",
+    "yogaMat",
+    "SmartWatch",
+    "Coffee Maker",
+    "RunningShoes",
+];
+
+
+const body = document.body;
+
+products.forEach((description) => {
+    const h1 = document.createElement("h1");
+    h1.textContent = description;
+    body.appendChild(h1);
+});
+    </script>
+
+</body>
+</html>
